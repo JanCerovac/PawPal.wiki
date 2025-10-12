@@ -4,7 +4,7 @@
 # PawPal
 
 ##### Tim:<TG13.1>
-##### Hod Dogs 
+##### DogHub
 
 ##### Nastavnik: Vlado Sruk
 
