@@ -21,7 +21,7 @@
 - **Datum:** 03.11.2025.
 - **Prisustvovali:** D. Mamula, J. Andrić, J. Cerovac, V. Magdić, D. Grus, M. Ilić, G. Mihaljević
 - **Teme:**
-  - Uvođenje prijave putem vanjskog pružatelja identiteta
+  - Uvođenje mogućnosti prijave
   - Dogovor oko toka postavljanja profila i korisničke uloge
   - Usklađivanje modela podataka s dogovorenim tokovima
 
