@@ -11,12 +11,12 @@ Ovaj dnevnik promjena evidentira promjene i dopune projektne dokumentacije. Svak
 | 0.7 | Dopunjeno poglavlje 3. Specifikacija zahtjeva sustava | Dominik Grus | 14.11.2025. |
 | 0.8 | Izrađeno poglavlje 4. Arhitektura i dizajn sustava | Jan Cerovac | 14.11.2025. |
 | 0.9 | Izrađen prilog A. Dnevnik promjena dokumentacije | Jan Cerovac | 14.11.2025. |
-| 1.0 | Dopunjen prilog C. Prikaz aktivnosti grupe | Jan Cerovac | 23.11.2025. |
-| 1.1 | Izrađeno poglavlje 5. Arhitektura komponenata i razmještaja | Dominik Grus | 22.01.2026. |
-| 1.2 | Izrađeno poglavlje 6. Ispitivanje programskog rješenja | Dominik Grus | 22.01.2026. |
-| 1.3 | Izrađeno poglavlje 7. Tehnologije za implementaciju aplikacije | Dominik Grus | 22.01.2026. |
-| 1.4 | Izrađeno poglavlje 9. Zaključak i budući rad | Jan Cerovac | 22.01.2026. |
-| 1.5 | Dopunjen prilog A. Dnevnik promjena dokumentacije | Jan Cerovac | 22.01.2026. |
-| 1.6 | Izrađen prilog B. Popis literature | Jan Cerovac | 22.01.2026. |
-| 1.7 | Dopunjen prilog C. Prikaz aktivnosti grupe | Jan Cerovac | 22.01.2026. |
+| 1.0 | Izrađeno poglavlje 5. Arhitektura komponenata i razmještaja | Dominik Grus | 22.01.2026. |
+| 1.1 | Izrađeno poglavlje 6. Ispitivanje programskog rješenja | Dominik Grus | 22.01.2026. |
+| 1.2 | Izrađeno poglavlje 7. Tehnologije za implementaciju aplikacije | Dominik Grus | 22.01.2026. |
+| 1.3 | Izrađeno poglavlje 9. Zaključak i budući rad | Jan Cerovac | 22.01.2026. |
+| 1.4 | Dopunjen prilog A. Dnevnik promjena dokumentacije | Jan Cerovac | 22.01.2026. |
+| 1.5 | Izrađen prilog A. Popis literature | Jan Cerovac | 22.01.2026. |
+| 1.6 | Dopunjen prilog B. Prikaz aktivnosti grupe | Jan Cerovac | 22.01.2026. |
+| 1.7 | Dopunjen prilog B. Prikaz aktivnosti grupe | Jan Cerovac | 23.01.2026. |
 | 1.8 | Izrađeno poglavlje 8. Upute za puštanje u pogon | Jan Cerovac | 23.01.2026. |
