@@ -1,5 +1,3 @@
-# B. Popis literature
-
 U izradi projekta korišteni su sljedeći izvori (službena dokumentacija tehnologija, priručnici i ostali materijali):
 
 1. Dokumentacija za Spring Boot 
