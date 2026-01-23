@@ -4,7 +4,7 @@ Ovaj dnevnik promjena evidentira promjene i dopune projektne dokumentacije. Svak
 |---:|---|---|---|
 | 0.1 | Izrađeno poglavlje 1. Opis projektnog zadatka | Dominik Grus | 12.10.2025. |
 | 0.2 | Izrađeno poglavlje 2. Analiza zahtjeva | Dominik Grus | 22.10.2025. |
-| 0.3 | Izrađeno poglavlje 3. Specifikacija zahtjeva sustava | Dominik Grus | 22.10.2025. |
+| 0.3 | Izrađen kostur cijele wiki stranice | Dominik Grus, Jan Cerovac| 22.10.2025. |
 | 0.4 | Dopunjeno poglavlje 2. Analiza zahtjeva | Jakov Andrić | 09.11.2025. |
 | 0.5 | Dopunjeno poglavlje 3. Specifikacija zahtjeva sustava | Jakov Andrić | 09.11.2025. |
 | 0.6 | Dopunjeno poglavlje 2. Analiza zahtjeva | Jan Cerovac | 14.11.2025. |
