@@ -72,7 +72,8 @@
 | spajanje s bazom podataka | 6 |  |  | 4 |  |  | 2 |
 | izrada prezentacije |  | 1 |  |  | 1 |  |  |
 
-##Dijagram pregleda promjena
+
+## Dijagram pregleda promjena
 
 ---
 
