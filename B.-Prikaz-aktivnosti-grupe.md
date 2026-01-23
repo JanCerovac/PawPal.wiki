@@ -72,6 +72,12 @@
 | spajanje s bazom podataka | 6 |  |  | 4 |  |  | 2 |
 | izrada prezentacije |  | 1 |  |  | 1 |  |  |
 
+##Dijagram pregleda promjena
+
+---
+
+<img width="1133" height="669" alt="image" src="https://github.com/user-attachments/assets/c05af7aa-b9ec-4d7e-b843-9b32c57b06c0" />
+
 ## Ključni izazovi i rješenja
 
 ---
