@@ -1,43 +1,24 @@
-Ovaj dnevnik promjena evidentira ključne promjene u repozitoriju projekta PawPal. Zapisi su izrađeni na temelju povijesti commitova na grani `main`, pri čemu je svaki commit evidentiran kao zasebna revizija dokumentacije.
+# A. Dnevnik promjena dokumentacije
+
+Ovaj dnevnik promjena evidentira promjene i dopune projektne dokumentacije. Svaka značajna izmjena dokumentacije evidentirana je kao zasebna revizija.
 
 | Rev. | Opis promjene/dodatka | Autor | Datum |
 |---:|---|---|---|
-| 0.1 | Initial commit | Dominik Grus | 12.10.2025. |
-| 0.2 | Create LICENSE | Dominik Grus | 12.10.2025. |
-| 0.3 | Create CODE_OF_CONDUCT.md | Dominik Grus | 12.10.2025. |
-| 0.4 | Update README.md | Dominik Grus | 12.10.2025. |
-| 0.5 | Dodana početna struktura projekta. | Jakov Andrić | 20.10.2025. |
-| 0.6 | Dodan user journey mapa napravljena u FigJam-u | Damjan Mamula | 21.10.2025. |
-| 0.7 | Dodani funkcijski zahtjevi sustava | Dominik Grus | 21.10.2025. |
-| 0.8 | Add files via upload | Marija Ilić | 22.10.2025. |
-| 0.9 | Dodan backend za login. | Jakov Andrić | 30.10.2025. |
-| 1.0 | Dodan static HTML i CSS za login page | Damjan Mamula | 30.10.2025. |
-| 1.1 | Merge branch 'dev' | Jakov Andrić | 02.11.2025. |
-| 1.2 | Izmjene na login.html i login.css te dodana nova stranica za registraciju novih korisnika | Damjan Mamula | 05.11.2025. |
-| 1.3 | Implementiran OAuth2 za prijavu preko Google-a. | Jakov Andrić | 06.11.2025. |
-| 1.4 | Završena prva verzija login i registration funkcija. | Jakov Andrić | 06.11.2025. |
-| 1.5 | Dodajem prvu verziju backend-a za postavljanje profila (OWNER ili WALKER) | Jakov Andrić | 07.11.2025. |
-| 1.6 | Dodan HTML, CSS i JS za profile setup page | Damjan Mamula | 11.11.2025. |
-| 1.7 | Merge branch 'main' | Damjan Mamula | 11.11.2025. |
-| 1.8 | Završen endpoint /setup za određivanje korisničke uloge. | Jakov Andrić | 11.11.2025. |
-| 1.9 | Dodan homepage.html | Marija Ilić | 13.11.2025. |
-| 2.0 | Dodan homepage.css | Marija Ilić | 13.11.2025. |
-| 2.1 | Dodane ikone za toolbar | Marija Ilić | 13.11.2025. |
-| 2.2 | Implementiran backend za homepage.html. | Jakov Andrić | 13.11.2025. |
-| 2.3 | Izmjena na CSS-u za Setup page, loše poravnanje za neke web preglednike | Damjan Mamula | 13.11.2025. |
-| 2.4 | Uklonjen test primjer iz homepage.html i popravljena veličina fonta u homepage.css | Marija Ilić | 14.11.2025. |
-| 2.5 | Dodan link za stranicu. | Jakov Andrić | 14.11.2025. |
-| 2.6 | Dodane nove funkcionalnosti u homepage.html, prilagođen homepage.css i dodane nove ikone. | Marija Ilić | 13.01.2026. |
-| 2.7 | Dodan payment.html i prilagođen homepage.css | Marija Ilić | 15.01.2026. |
-| 2.8 | Dodan backend za Google Calendar. | Jakov Andrić | 15.01.2026. |
-| 2.9 | Uređen kod. | Jakov Andrić | 15.01.2026. |
-| 3.0 | Izmjene na homepage.html (dodan walk page za ownera i popup window) te u homepage.css | Damjan Mamula | 16.01.2026. |
-| 3.1 | Dodani popUps za potvrdu rezervacije | Damjan Mamula | 21.01.2026. |
-| 3.2 | Dodan html, css i js za Admin korisnika | Damjan Mamula | 21.01.2026. |
-| 3.3 | Popravljeni buggovi s porastom dinamičkog kontejnera | Damjan Mamula | 23.01.2026. |
-| 3.4 | Dodan backend za admina, uređen kod | Jakov Andrić | 23.01.2026. |
-| 3.5 | Izmjena u homepage.html -> payment vraćen unutra, nepotrebni buttoni odstranjeni | Damjan Mamula | 23.01.2026. |
-| 3.6 | Izmjene i u homepage.css | Damjan Mamula | 23.01.2026. |
-| 3.7 | Dodane datoteke za testiranje | Dominik Grus | 23.01.2026. |
-| 3.8 | Dodan jednostavan backend za payment, uređen kod | Jakov Andrić | 23.01.2026. |
-| 3.9 | bugfixes | Jakov Andrić | 23.01.2026. |
+| 0.1 | Izrađeno poglavlje 1. Opis projektnog zadatka | Dominik Grus | 12.10.2025. |
+| 0.2 | Izrađeno poglavlje 2. Analiza zahtjeva | Dominik Grus | 22.10.2025. |
+| 0.3 | Izrađeno poglavlje 3. Specifikacija zahtjeva sustava | Dominik Grus | 22.10.2025. |
+| 0.4 | Dopunjeno poglavlje 2. Analiza zahtjeva | Jakov Andrić | 09.11.2025. |
+| 0.5 | Dopunjeno poglavlje 3. Specifikacija zahtjeva sustava | Jakov Andrić | 09.11.2025. |
+| 0.6 | Dopunjeno poglavlje 2. Analiza zahtjeva | Jan Cerovac | 14.11.2025. |
+| 0.7 | Dopunjeno poglavlje 3. Specifikacija zahtjeva sustava | Dominik Grus | 14.11.2025. |
+| 0.8 | Izrađeno poglavlje 4. Arhitektura i dizajn sustava | Jan Cerovac | 14.11.2025. |
+| 0.9 | Izrađen prilog A. Dnevnik promjena dokumentacije | Jan Cerovac | 14.11.2025. |
+| 1.0 | Dopunjen prilog C. Prikaz aktivnosti grupe | Jan Cerovac | 23.11.2025. |
+| 1.1 | Izrađeno poglavlje 5. Arhitektura komponenata i razmještaja | Dominik Grus | 22.01.2026. |
+| 1.2 | Izrađeno poglavlje 6. Ispitivanje programskog rješenja | Dominik Grus | 22.01.2026. |
+| 1.3 | Izrađeno poglavlje 7. Tehnologije za implementaciju aplikacije | Dominik Grus | 22.01.2026. |
+| 1.4 | Izrađeno poglavlje 9. Zaključak i budući rad | Jan Cerovac | 22.01.2026. |
+| 1.5 | Dopunjen prilog A. Dnevnik promjena dokumentacije | Jan Cerovac | 22.01.2026. |
+| 1.6 | Izrađen prilog B. Popis literature | Jan Cerovac | 22.01.2026. |
+| 1.7 | Dopunjen prilog C. Prikaz aktivnosti grupe | Jan Cerovac | 22.01.2026. |
+| 1.8 | Izrađeno poglavlje 8. Upute za puštanje u pogon | Jan Cerovac | 23.01.2026. |
