@@ -1,5 +1,3 @@
-# A. Dnevnik promjena dokumentacije
-
 Ovaj dnevnik promjena evidentira ključne promjene u repozitoriju projekta PawPal. Zapisi su izrađeni na temelju povijesti commitova na grani `main`, pri čemu je svaki commit evidentiran kao zasebna revizija dokumentacije.
 
 | Rev. | Opis promjene/dodatka | Autor | Datum |
