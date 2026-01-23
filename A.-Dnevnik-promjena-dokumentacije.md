@@ -1,5 +1,3 @@
-# A. Dnevnik promjena dokumentacije
-
 Ovaj dnevnik promjena evidentira promjene i dopune projektne dokumentacije. Svaka značajna izmjena dokumentacije evidentirana je kao zasebna revizija.
 
 | Rev. | Opis promjene/dodatka | Autor | Datum |
