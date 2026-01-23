@@ -36,3 +36,10 @@ Ovaj dnevnik promjena evidentira ključne promjene u repozitoriju projekta PawPa
 | 3.0 | Izmjene na homepage.html (dodan walk page za ownera i popup window) te u homepage.css | Damjan Mamula | 16.01.2026. |
 | 3.1 | Dodani popUps za potvrdu rezervacije | Damjan Mamula | 21.01.2026. |
 | 3.2 | Dodan html, css i js za Admin korisnika | Damjan Mamula | 21.01.2026. |
+| 3.3 | Popravljeni buggovi s porastom dinamičkog kontejnera | Damjan Mamula | 23.01.2026. |
+| 3.4 | Dodan backend za admina, uređen kod | Jakov Andrić | 23.01.2026. |
+| 3.5 | Izmjena u homepage.html -> payment vraćen unutra, nepotrebni buttoni odstranjeni | Damjan Mamula | 23.01.2026. |
+| 3.6 | Izmjene i u homepage.css | Damjan Mamula | 23.01.2026. |
+| 3.7 | Dodane datoteke za testiranje | Dominik Grus | 23.01.2026. |
+| 3.8 | Dodan jednostavan backend za payment, uređen kod | Jakov Andrić | 23.01.2026. |
+| 3.9 | bugfixes | Jakov Andrić | 23.01.2026. |
