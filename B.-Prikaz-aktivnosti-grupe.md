@@ -1,5 +1,6 @@
-# Dnevnik sastajanja
+## Dnevnik sastajanja
 
+---
 
 ## 1. sastanak
 - **Datum:** 08.10.2025.
@@ -39,3 +40,50 @@
   - Usklađivanje integracija vanjskih servisa s ostatkom sustava
   - Dogovor oko UI nadogradnji i završnih dorada
   - Pregled preostalih priloga dokumentacije i plan dovršetka
+
+## Tablica aktivnosti
+
+---
+
+| Aktivnost | Jakov | Damjan | Marija | Vito | Dominik | Jan | Gregor |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Upravljanje projektom |  |  |  |  |  | 6 |  |
+| Opis projektnog zadatka |  |  |  |  | 1 | 2 |  |
+| Funkcionalni zahtjevi | 0.5 | 0.5 |  |  | 2 | 1 | 0.5 |
+| Opis pojedinih obrazaca |  |  |  |  | 1 | 1 |  |
+| Dijagram obrazaca |  |  |  |  | 4 |  |  |
+| Sekvencijski dijagrami |  |  |  |  | 2 |  |  |
+| Opis ostalih zahtjeva |  |  |  |  |  | 1 |  |
+| Arhitektura i dizajn sustava | 2 | 2 | 1 |  |  |  | 1 |
+| Baza podataka | 3 |  |  | 8 |  |  |  |
+| Dijagram razreda |  |  |  |  |  |  |  |
+| Dijagram stanja |  |  |  |  | 2 |  |  |
+| Dijagram aktivnosti |  |  |  |  | 2 |  |  |
+| Dijagram komponenti |  |  |  |  | 2 |  |  |
+| Korištene tehnologije i alati | 1 | 8 |  | 1 |  | 4 | 1 |
+| Ispitivanje programskog rješenja | 5 | 2 | 2 |  | 5 |  | 2 |
+| Dijagram razmještaja |  |  |  |  | 1 | 1 |  |
+| Upute za puštanje u pogon |  |  |  |  |  | 5 |  |
+| Dnevnik sastajanja |  |  |  |  |  | 2 |  |
+| Zaključak i budući rad |  |  |  |  |  | 2 |  |
+| Popis literature |  |  |  |  |  | 1 |  |
+| izradu aplikacije | 30 | 27 | 35 |  |  |  | 28 |
+| izrada baze podataka | 4 |  |  | 12 |  |  |  |
+| spajanje s bazom podataka | 6 |  |  | 4 |  |  | 2 |
+| izrada prezentacije |  | 1 |  |  | 1 |  |  |
+
+## Ključni izazovi i rješenja
+
+---
+
+- Zaključno  
+  Najveći izazovi tijekom razvoja PawPal sustava bili su koordinacija rada tima, usklađivanje frontenda i backenda te stabilizacija sustava pred rokove
+
+- Opis izazova  
+  - Integracija dijelova sustava često je kasnila u odnosu na plan  
+  - Usklađivanje dokumentacije i implementacije  
+  - Tehnički problemi i dorade nakon spajanja funkcionalnosti u cjelinu  
+
+- Rješenja i naučene lekcije  
+  - Jasnije definiranje prioriteta 
+  - Pravovremena komunikacija između frontenda i backenda te dogovor oko sučelja  
